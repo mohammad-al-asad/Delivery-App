@@ -5,7 +5,7 @@ import app from "./app";
 import connectDB from "./config/database";
 import { env } from "./config/env";
 import { logger } from "./utils/logger";
-import 'dotenv/config';
+import "dotenv/config";
 
 const startServer = async () => {
   try {
@@ -16,8 +16,9 @@ const startServer = async () => {
       );
     });
   } catch (error) {
-    logger.error(error, "Failed to start the server:")
+    logger.error(error, "Failed to start the server:");
     process.exit(1);
   }
 };
+
 startServer();
