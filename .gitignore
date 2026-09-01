@@ -1,10 +1,6 @@
 # Environment variable files
-.env
-.env.*
 *.env
 *.env.*
-**/.env
-**/.env.*
 .env*.local
 
 # Dependencies
@@ -18,6 +14,10 @@ dist/
 **/.expo/
 web-build/
 **/web-build/
+android/
+**/android/
+ios/
+**/ios/
 
 # Logs
 logs
@@ -29,7 +29,6 @@ pnpm-debug.log*
 
 # OS / Editor
 .DS_Store
-.vscode/*
 !.vscode/extensions.json
 .idea
 
