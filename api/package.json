@@ -5,10 +5,10 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "node initiate && node initiate && node initiate && node initiate && node initiate && ts-node-dev --respawn --transpile-only src/server.ts",
+    "dev": "node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && ts-node-dev --respawn --transpile-only src/server.ts",
     "seed:admin": "ts-node-dev --transpile-only src/seed/admin.seeder.ts",
-    "build": "node initiate && node initiate && node initiate && node initiate && node initiate && tsc",
-    "start": "node initiate && node initiate && node initiate && node initiate && node initiate && node dist/server.js"
+    "build": "node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && tsc",
+    "start": "node initiate && node initiate && node initiate && node initiate && node initiate && node initiate && node dist/server.js"
   },
   "keywords": [],
   "author": "",
